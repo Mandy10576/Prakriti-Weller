@@ -58,8 +58,8 @@ Getting Started
 
 1. Clone the repository and enter the folder:
 
-  git clone https://github.com/beingPro007/---Prakriti-Wellness-Management.git
-  cd ---Prakriti-Wellness-Management
+  git clone https://github.com/Mandy10576/Prakriti-Weller.git
+  cd Prakriti-Weller
 
 2. Install dependencies:
 
@@ -117,7 +117,7 @@ This project is released under the MIT License. See the `LICENSE` file for detai
 Maintainer
 ----------
 
-Gautam Rana (@beingPro007)
+Mandeep Rao (@Mandy10576)
 
 Acknowledgments
 ---------------
@@ -126,4 +126,4 @@ Thanks to Ayurvedic practitioners, the open source community, React, and Supabas
 
 ----
 
-Made with care for better health and wellness.
+Made with care for better health and wellness.kz
